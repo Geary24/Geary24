@@ -1,27 +1,27 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:203a43&height=200&section=header&text=Welcome%20to%20My%20GitHub&fontColor=ffffff)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1f2933,100:111827&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=40&fontColor=ffffff)
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
 ## 👋 Halo, saya Geary!
 
-🎓 Pelajar RPL  
-💻 Belajar Web & Java  
-🔥 Target: jadi programmer handal
+🎓 Pelajar *RPL*  
+🌐 Fokus belajar *Web*  
+🧠 Tech stack utama: *HTML & Bootstrap*  
+🎯 Target: jadi programmer handal & konsisten belajar
 
 ---
-### 🌐 Sosial Media
+## ⚙️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,bootstrap,github" />
+</p>
+
+---
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Geary24&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Geary24&layout=compact&theme=tokyonight)
+---
+## 🌐 Social Media
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/gearyermss)
 
-
 ---
-### 🛠️ Skill
-- HTML, CSS
-- PHP
-- Java
-- Git & GitHub
-
----
-
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Geary24&show_icons=true&theme=tokyonight)
+✨ "Belajar pelan-pelan, yang penting konsisten." ✨
